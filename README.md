@@ -30,7 +30,6 @@ print the characters and its huffmancode.
 ## Program:
 
 ```
-# Step 1: Get the input string
 input_string = "Priyadharshini G"  # Example input string
 # Step 2: Calculate frequency of each character in the input string
 frequency = {}
@@ -68,20 +67,17 @@ def generate_codes(tree, code=""):
 
 generate_codes(huffman_tree)
 # Step 6: Print the characters and their Huffman codes
-print("Character | Priyadharshini G")
+print("Character | Huffman Code")
 print("-------------------------")
 for char, code in huffman_codes.items():
     print(f"    {char}    |    {code}")
-
-
-
 
 ```
 
 
 ## Output
 
-<img width="217" height="230" alt="image" src="https://github.com/user-attachments/assets/01a8f90f-ef86-4608-b317-85b5e086c05a" />
+<img width="237" height="227" alt="image" src="https://github.com/user-attachments/assets/82e896c8-9c6d-4eb8-b9e3-ff23be8fbe88" />
 
 
 
